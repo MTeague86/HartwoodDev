@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071514" />
+    <title>Hartwood: Emberwatch</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="brand"><span class="sigil">✦</span><div><p>HARTWOOD</p><h1>Emberwatch</h1></div></header>
+      <section class="stage" aria-label="Hartwood game area">
+        <canvas id="game" width="1280" height="720"></canvas>
+        <div class="hud" aria-live="polite">
+          <div class="stat"><span>SHRINE</span><div class="bar"><i id="healthBar"></i></div></div>
+          <div class="wave"><span>WAVE</span><strong id="wave">1</strong></div>
+          <div class="score"><span>LIGHT GATHERED</span><strong id="score">0000</strong></div>
+        </div>
+        <div class="corner-actions">
+          <button id="mute" aria-label="Toggle sound">Sound · On</button>
+          <button id="pause" aria-label="Pause game">Pause</button>
+        </div>
+        <div class="overlay" id="overlay">
+          <p class="eyebrow" id="eyebrow">A MIDNIGHT VIGIL</p>
+          <h2 id="title">Keep the last<br /><em>ember alive.</em></h2>
+          <p id="message">The old grove is stirring. Guide the warden, gather light, and hold the shadows back until dawn.</p>
+          <button class="primary" id="start">Begin the watch <span>→</span></button>
+          <div class="controls"><span><kbd>WASD</kbd> or <kbd>ARROWS</kbd> to move</span><span><kbd>SPACE</kbd> to pause</span><span>Touch the grove to guide</span></div>
+          <p class="best" id="best">BEST LIGHT · 0000</p>
+        </div>
+        <div class="toast" id="toast"></div>
+      </section>
+      <footer><span>THE FOREST REMEMBERS</span><span>Survive the night · Gather lost light</span></footer>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
